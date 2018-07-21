@@ -1,1 +1,0 @@
-This guide will help you set up your secure node for ZenCash.

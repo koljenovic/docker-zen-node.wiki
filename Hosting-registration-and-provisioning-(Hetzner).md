@@ -45,7 +45,7 @@ Finally you can hit that "Create & Buy now" button to complete the process.
 
 ![](https://mangefort.keybase.pub/zenodes/hetzner/provision/buy_now.png)
 
-## Step 8. - Choose quantity and buy
+## Step 8. - Node details
 After a short while your nodes should be up and shown listed inside your project, use the displayed IP address to access your node or forward it to the person setting up your node.
 
 ![](https://mangefort.keybase.pub/zenodes/hetzner/provision/ip_address.png)
